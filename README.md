@@ -1,6 +1,5 @@
-# Robotika-Medis---Smart-Nurse-Call-System
-# Smart Nurse Call System
-**UAS Robot Medis 2026 | ESP32 DevKit klasik • ROS 2 Jazzy • Ruang 01**
+# Robotika-Medis Smart-Nurse-Call-System
+**ESP32 DevKit klasik • ROS 2 Jazzy • Ruang 01**
 
 Simulator panggilan perawat menggunakan satu tombol. Durasi tekan menentukan prioritas. Monitor mengurutkan permintaan dan mencatat penerimaan sampai selesai. Prototipe untuk demonstrasi kelas, tidak untuk layanan klinis. Ambang waktu adalah aturan proyek. Panggilan baru dikirim setelah tombol dilepas.
 
@@ -9,10 +8,11 @@ Simulator panggilan perawat menggunakan satu tombol. Durasi tekan menentukan pri
 ## Tim
 Lengkapi sebelum publikasi. Sesuaikan baris dengan jumlah anggota. Ganti identitas contoh maintainer di src/nurse_call/package.xml.
 
-| Nama | NIM sesuai ketentuan kampus | Profil singkat dan kontribusi |
+| Nama | NIM | Kontribusi |
 |---|---|---|
-| [nama] | [NIM] | [peran dan bagian yang dikerjakan] |
-| [nama] | [NIM] | [peran dan bagian yang dikerjakan] |
+| [Azaria Fadilah] | [123430065] | [peran dan bagian yang dikerjakan] |
+| [Jordi Dwi Setaiawan] | [NIM] | [peran dan bagian yang dikerjakan] |
+| [Sulthan Rayyanir Yursyadul Rizq] | [NIM] | [peran dan bagian yang dikerjakan] |
 
 ## Rancangan
 Tombol sederhana hanya memberi informasi ditekan atau dilepas. Proyek ini menunjukkan bagaimana satu tombol dapat menghasilkan tiga jenis permintaan dan bagaimana operator dapat menangani beberapa panggilan tanpa kehilangan daftar sebelumnya. Tujuan pengujian adalah membandingkan hasil klasifikasi dengan durasi yang dikirim, mengamati komunikasi dua node dan menguji urutan penanganan.
